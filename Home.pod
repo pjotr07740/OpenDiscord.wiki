@@ -34,6 +34,14 @@
 <dd>
 <div class="desc"><p>This is the blist.xyz API Wrapper …</p></div>
 </dd>
+<dt><code class="name"><a title="OpenDiscord.botsondiscord" href="botsondiscord.html">OpenDiscord.botsondiscord</a></code></dt>
+<dd>
+<div class="desc"><p>Just the same as everything else. Define the class, call a method.</p></div>
+</dd>
+<dt><code class="name"><a title="OpenDiscord.discordlabs" href="discordlabs.html">OpenDiscord.discordlabs</a></code></dt>
+<dd>
+<div class="desc"><p>The API wrapper for discordbotlabs, forked from botlabs.py …</p></div>
+</dd>
 </dl>
 </section>
 <section>
@@ -53,6 +61,8 @@
 <ul>
 <li><code><a title="OpenDiscord.arcane_center" href="arcane_center.html">OpenDiscord.arcane_center</a></code></li>
 <li><code><a title="OpenDiscord.blist" href="blist.html">OpenDiscord.blist</a></code></li>
+<li><code><a title="OpenDiscord.botsondiscord" href="botsondiscord.html">OpenDiscord.botsondiscord</a></code></li>
+<li><code><a title="OpenDiscord.discordlabs" href="discordlabs.html">OpenDiscord.discordlabs</a></code></li>
 </ul>
 </li>
 </ul>
